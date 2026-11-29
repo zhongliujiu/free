@@ -5,15 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇷 IR 01 - free
-  type: vmess
-  server: 109.94.164.74
-  port: 2080
-  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 37.32.44.76
+  port: 443
+  uuid: deadfa24-decd-53ed-b188-17df774f2c56
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: asset.aparat.com
+  network: ws
+  ws-opts:
+    path: /pl/tr/10/l/w/7c2ie+VcbhljCIE9
+    headers:
+      Host: vod.ufduiudud.site
 proxy-groups:
 - name: PROXIES
   type: select
