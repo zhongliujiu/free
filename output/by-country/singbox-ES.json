@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇸 西班牙 (Spain) 01 - free"
+        "🇪🇸 西班牙 (Spain) 01 - free",
+        "🇪🇸 西班牙 (Spain) 02 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇸 西班牙 (Spain) 01 - free"
+        "🇪🇸 西班牙 (Spain) 01 - free",
+        "🇪🇸 西班牙 (Spain) 02 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
