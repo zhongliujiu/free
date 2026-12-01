@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇦 SA 01 - free"
+        "🇫🇮 FI 01 - free",
+        "🇫🇮 FI 02 - free",
+        "🇫🇮 FI 03 - free",
+        "🇫🇮 FI 04 - free",
+        "🇫🇮 FI 05 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇦 SA 01 - free"
+        "🇫🇮 FI 01 - free",
+        "🇫🇮 FI 02 - free",
+        "🇫🇮 FI 03 - free",
+        "🇫🇮 FI 04 - free",
+        "🇫🇮 FI 05 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },

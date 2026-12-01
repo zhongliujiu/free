@@ -6,14 +6,28 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇨 SC 01 - free"
+        "🇸🇨 SC 01 - free",
+        "🇸🇨 SC 02 - free",
+        "🇸🇨 SC 03 - free",
+        "🇸🇨 SC 04 - free",
+        "🇸🇨 SC 05 - free",
+        "🇸🇨 SC 06 - free",
+        "🇸🇨 SC 07 - free",
+        "🇸🇨 SC 08 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 SC 01 - free"
+        "🇸🇨 SC 01 - free",
+        "🇸🇨 SC 02 - free",
+        "🇸🇨 SC 03 - free",
+        "🇸🇨 SC 04 - free",
+        "🇸🇨 SC 05 - free",
+        "🇸🇨 SC 06 - free",
+        "🇸🇨 SC 07 - free",
+        "🇸🇨 SC 08 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
