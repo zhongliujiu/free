@@ -4,29 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 ID 01 - free
+- name: 🇮🇷 IR 01 - free
   type: vless
-  server: 130.94.95.126
+  server: 45.142.189.98
   port: 443
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  uuid: 8e898e7b-158d-4505-a490-8e7ee8a81767
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
+  servername: www.iran-technology.com
+  network: ws
+  ws-opts:
+    path: /ZxCvBnM!2345qWeRtYui1EN
+    headers:
+      Host: www.iran-technology.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 ID 01 - free
+  - 🇮🇷 IR 01 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 ID 01 - free
+  - 🇮🇷 IR 01 - free
 rules:
 - MATCH,PROXIES
