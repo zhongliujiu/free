@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - free
   type: vless
+  server: 154.218.15.250
+  port: 2083
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: proxy-1cu.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-1cu.pages.dev
+- name: 🇸🇨 SC 02 - free
+  type: vless
   server: 45.145.56.134
   port: 443
   uuid: 881ae950-6a86-491e-aa90-7087d243637c
@@ -13,7 +27,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: de5.omgcloud.ru
-- name: 🇸🇨 SC 02 - free
+- name: 🇸🇨 SC 03 - free
+  type: vless
+  server: 154.211.8.227
+  port: 2087
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: proxy-34l.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-34l.pages.dev
+- name: 🇸🇨 SC 04 - free
   type: vless
   server: 45.145.56.45
   port: 443
@@ -22,7 +50,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
-- name: 🇸🇨 SC 03 - free
+- name: 🇸🇨 SC 05 - free
   type: vless
   server: 45.145.56.134
   port: 443
@@ -31,19 +59,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: de5.omgcloud.ru
-- name: 🇸🇨 SC 04 - free
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-- name: 🇸🇨 SC 05 - free
+- name: 🇸🇨 SC 06 - free
   type: vless
   server: 45.145.56.134
   port: 443
@@ -62,6 +78,7 @@ proxy-groups:
   - 🇸🇨 SC 03 - free
   - 🇸🇨 SC 04 - free
   - 🇸🇨 SC 05 - free
+  - 🇸🇨 SC 06 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -72,5 +89,6 @@ proxy-groups:
   - 🇸🇨 SC 03 - free
   - 🇸🇨 SC 04 - free
   - 🇸🇨 SC 05 - free
+  - 🇸🇨 SC 06 - free
 rules:
 - MATCH,PROXIES
