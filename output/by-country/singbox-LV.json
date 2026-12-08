@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇱🇻 LV 01 - free",
+        "🇱🇻 LV 02 - free",
+        "🇱🇻 LV 03 - free",
+        "🇱🇻 LV 04 - free",
+        "🇱🇻 LV 05 - free",
+        "🇱🇻 LV 06 - free",
+        "🇱🇻 LV 07 - free",
+        "🇱🇻 LV 08 - free",
+        "🇱🇻 LV 09 - free",
+        "🇱🇻 LV 10 - free"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇱🇻 LV 01 - free",
+        "🇱🇻 LV 02 - free",
+        "🇱🇻 LV 03 - free",
+        "🇱🇻 LV 04 - free",
+        "🇱🇻 LV 05 - free",
+        "🇱🇻 LV 06 - free",
+        "🇱🇻 LV 07 - free",
+        "🇱🇻 LV 08 - free",
+        "🇱🇻 LV 09 - free",
+        "🇱🇻 LV 10 - free"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

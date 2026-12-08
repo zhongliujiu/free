@@ -6,46 +6,19 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - free
   type: vless
-  server: 45.145.56.45
+  server: 16.170.253.163
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 02 - free
-  type: vless
-  server: 154.211.8.227
-  port: 2087
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxy-34l.pages.dev
+  servername: aiyawoqushangtoule.dpdns.org
   network: ws
   ws-opts:
-    path: /
+    path: /pyip=ProxyIP.SE.CMLiussss.net
     headers:
-      Host: proxy-34l.pages.dev
-- name: 🇸🇨 SC 03 - free
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 04 - free
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 05 - free
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇨 SC 02 - free
   type: vless
   server: 154.218.15.250
   port: 2083
@@ -59,7 +32,21 @@ proxies:
     path: /
     headers:
       Host: proxy-1cu.pages.dev
-- name: 🇸🇨 SC 06 - free
+- name: 🇸🇨 SC 03 - free
+  type: vless
+  server: 154.211.8.227
+  port: 2087
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: proxy-34l.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-34l.pages.dev
+- name: 🇸🇨 SC 04 - free
   type: vless
   server: 45.145.56.45
   port: 443
@@ -77,8 +64,6 @@ proxy-groups:
   - 🇸🇨 SC 02 - free
   - 🇸🇨 SC 03 - free
   - 🇸🇨 SC 04 - free
-  - 🇸🇨 SC 05 - free
-  - 🇸🇨 SC 06 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -88,7 +73,5 @@ proxy-groups:
   - 🇸🇨 SC 02 - free
   - 🇸🇨 SC 03 - free
   - 🇸🇨 SC 04 - free
-  - 🇸🇨 SC 05 - free
-  - 🇸🇨 SC 06 - free
 rules:
 - MATCH,PROXIES
