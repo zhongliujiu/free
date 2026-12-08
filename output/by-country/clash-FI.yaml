@@ -6,90 +6,6 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - free
   type: vless
-  server: 194.113.38.246
-  port: 443
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aiyawoqushangtoule.dpdns.org
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.FI.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇫🇮 FI 02 - free
-  type: vless
-  server: 45.131.185.203
-  port: 443
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aiyawoqushangtoule.dpdns.org
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.FI.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇫🇮 FI 03 - free
-  type: vless
-  server: 93.152.207.174
-  port: 443
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aiyawoqushangtoule.dpdns.org
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.FI.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇫🇮 FI 04 - free
-  type: vless
-  server: 138.124.102.224
-  port: 443
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aiyawoqushangtoule.dpdns.org
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.FI.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇫🇮 FI 05 - free
-  type: vless
-  server: 78.17.216.65
-  port: 443
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aiyawoqushangtoule.dpdns.org
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.FI.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇫🇮 FI 06 - free
-  type: vless
-  server: 83.219.97.75
-  port: 443
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aiyawoqushangtoule.dpdns.org
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.FI.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇫🇮 FI 07 - free
-  type: vless
   server: 45.144.234.157
   port: 14430
   uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
@@ -107,23 +23,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇫🇮 FI 01 - free
-  - 🇫🇮 FI 02 - free
-  - 🇫🇮 FI 03 - free
-  - 🇫🇮 FI 04 - free
-  - 🇫🇮 FI 05 - free
-  - 🇫🇮 FI 06 - free
-  - 🇫🇮 FI 07 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 FI 01 - free
-  - 🇫🇮 FI 02 - free
-  - 🇫🇮 FI 03 - free
-  - 🇫🇮 FI 04 - free
-  - 🇫🇮 FI 05 - free
-  - 🇫🇮 FI 06 - free
-  - 🇫🇮 FI 07 - free
 rules:
 - MATCH,PROXIES
