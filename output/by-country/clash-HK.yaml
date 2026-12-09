@@ -6,97 +6,6 @@ log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - free
   type: vmess
-  server: 0:0:0:0:0:ffff:8d0b:9561
-  port: 666
-  uuid: rootface
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /tg@rootface
-    headers:
-      Host: 0:0:0:0:0:ffff:8d0b:9561
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - free
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - free
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - free
-  type: vmess
-  server: 0:0:0:0:0:ffff:8d0b:9561
-  port: 666
-  uuid: rootface
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /tg@rootface
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - free
-  type: vmess
-  server: 0:0:0:0:0:ffff:8d0b:9561
-  port: 666
-  uuid: rootface
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /tg@rootface
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - free
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtest.net
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - free
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - free
-  type: vmess
   server: 156.245.232.239
   port: 35043
   uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
@@ -110,20 +19,22 @@ proxies:
     path: /
     headers:
       Host: 156.245.232.239
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - free
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - free
   type: vless
-  server: 216.236.51.62
-  port: 1891
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: senflarelink-node-ze0qm5.pages.dev
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-ze0qm5.pages.dev
+  servername: speedtest.net
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - free
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -132,12 +43,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01 - free
   - 🇭🇰 中国香港 (Hong Kong) 02 - free
   - 🇭🇰 中国香港 (Hong Kong) 03 - free
-  - 🇭🇰 中国香港 (Hong Kong) 04 - free
-  - 🇭🇰 中国香港 (Hong Kong) 05 - free
-  - 🇭🇰 中国香港 (Hong Kong) 06 - free
-  - 🇭🇰 中国香港 (Hong Kong) 07 - free
-  - 🇭🇰 中国香港 (Hong Kong) 08 - free
-  - 🇭🇰 中国香港 (Hong Kong) 09 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -146,11 +51,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01 - free
   - 🇭🇰 中国香港 (Hong Kong) 02 - free
   - 🇭🇰 中国香港 (Hong Kong) 03 - free
-  - 🇭🇰 中国香港 (Hong Kong) 04 - free
-  - 🇭🇰 中国香港 (Hong Kong) 05 - free
-  - 🇭🇰 中国香港 (Hong Kong) 06 - free
-  - 🇭🇰 中国香港 (Hong Kong) 07 - free
-  - 🇭🇰 中国香港 (Hong Kong) 08 - free
-  - 🇭🇰 中国香港 (Hong Kong) 09 - free
 rules:
 - MATCH,PROXIES
