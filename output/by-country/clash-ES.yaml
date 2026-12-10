@@ -18,7 +18,7 @@ proxies:
   client-fingerprint: safari
 - name: 🇪🇸 西班牙 (Spain) 02 - free
   type: ss
-  server: leviko-es6634.shopingggg.ir
+  server: 108.181.121.170
   port: 443
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
@@ -34,7 +34,7 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: edge
+  client-fingerprint: random
 - name: 🇪🇸 西班牙 (Spain) 04 - free
   type: vless
   server: 212.227.235.66
@@ -46,7 +46,7 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇪🇸 西班牙 (Spain) 05 - free
   type: vless
   server: 212.227.235.66
@@ -58,7 +58,7 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: ios
+  client-fingerprint: chrome
 - name: 🇪🇸 西班牙 (Spain) 06 - free
   type: vless
   server: 212.227.235.66
@@ -82,14 +82,50 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇪🇸 西班牙 (Spain) 08 - free
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: ios
+- name: 🇪🇸 西班牙 (Spain) 09 - free
   type: ss
   server: 108.181.121.170
   port: 443
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
   udp: true
+- name: 🇪🇸 西班牙 (Spain) 10 - free
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 11 - free
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -103,6 +139,9 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 06 - free
   - 🇪🇸 西班牙 (Spain) 07 - free
   - 🇪🇸 西班牙 (Spain) 08 - free
+  - 🇪🇸 西班牙 (Spain) 09 - free
+  - 🇪🇸 西班牙 (Spain) 10 - free
+  - 🇪🇸 西班牙 (Spain) 11 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -116,5 +155,8 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 06 - free
   - 🇪🇸 西班牙 (Spain) 07 - free
   - 🇪🇸 西班牙 (Spain) 08 - free
+  - 🇪🇸 西班牙 (Spain) 09 - free
+  - 🇪🇸 西班牙 (Spain) 10 - free
+  - 🇪🇸 西班牙 (Spain) 11 - free
 rules:
 - MATCH,PROXIES

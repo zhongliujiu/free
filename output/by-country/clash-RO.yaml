@@ -4,24 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 - free
+- name: 🇷🇴 RO 01 - free
   type: ss
-  server: 107.161.174.215
-  port: 2089
+  server: 82.152.132.211
+  port: 8044
   cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
   udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 - free
+  - 🇷🇴 RO 01 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 - free
+  - 🇷🇴 RO 01 - free
 rules:
 - MATCH,PROXIES
