@@ -6,21 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - free
   type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 02 - free
-  type: vless
-  server: oracle.585456.xyz
+  server: 188.114.98.0
   port: 443
   uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
   udp: true
@@ -32,9 +18,36 @@ proxies:
     path: /oracle-ws
     headers:
       Host: oracle.585456.xyz
+- name: 🌐 其他地区 (Other) 02 - free
+  type: vless
+  server: 104.19.164.155
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 03 - free
   type: vless
-  server: 172.67.74.177
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🌐 其他地区 (Other) 04 - free
+  type: vless
+  server: 104.24.9.103
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -46,25 +59,23 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 04 - free
-  type: vmess
-  server: 104.27.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 05 - free
+  type: vless
+  server: 162.159.254.3
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 06 - free
   type: vmess
-  server: 172.67.167.78
+  server: 104.26.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -78,7 +89,7 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 06 - free
+- name: 🌐 其他地区 (Other) 07 - free
   type: vless
   server: 104.17.145.43
   port: 2083
@@ -92,7 +103,21 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 07 - free
+- name: 🌐 其他地区 (Other) 08 - free
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 09 - free
   type: vless
   server: 104.17.3.81
   port: 2083
@@ -106,9 +131,51 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 08 - free
+- name: 🌐 其他地区 (Other) 10 - free
   type: vless
-  server: 104.26.13.54
+  server: 104.21.76.177
+  port: 443
+  uuid: 83fa2b85-20ae-4905-ae8d-1f5487918612
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: crazy.nursatkurylys.kz
+  network: ws
+  ws-opts:
+    path: /api/v4/f9853951e81cad0a
+    headers:
+      Host: crazy.nursatkurylys.kz
+- name: 🌐 其他地区 (Other) 11 - free
+  type: vless
+  server: 172.64.150.13
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 12 - free
+  type: vless
+  server: 172.67.156.147
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 13 - free
+  type: vless
+  server: 104.16.149.244
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -119,6 +186,20 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🌐 其他地区 (Other) 14 - free
+  type: vless
+  server: 172.67.156.147
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -132,6 +213,12 @@ proxy-groups:
   - 🌐 其他地区 (Other) 06 - free
   - 🌐 其他地区 (Other) 07 - free
   - 🌐 其他地区 (Other) 08 - free
+  - 🌐 其他地区 (Other) 09 - free
+  - 🌐 其他地区 (Other) 10 - free
+  - 🌐 其他地区 (Other) 11 - free
+  - 🌐 其他地区 (Other) 12 - free
+  - 🌐 其他地区 (Other) 13 - free
+  - 🌐 其他地区 (Other) 14 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -145,5 +232,11 @@ proxy-groups:
   - 🌐 其他地区 (Other) 06 - free
   - 🌐 其他地区 (Other) 07 - free
   - 🌐 其他地区 (Other) 08 - free
+  - 🌐 其他地区 (Other) 09 - free
+  - 🌐 其他地区 (Other) 10 - free
+  - 🌐 其他地区 (Other) 11 - free
+  - 🌐 其他地区 (Other) 12 - free
+  - 🌐 其他地区 (Other) 13 - free
+  - 🌐 其他地区 (Other) 14 - free
 rules:
 - MATCH,PROXIES
