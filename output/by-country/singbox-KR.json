@@ -6,48 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 - free",
-        "🇰🇷 韩国 (South Korea) 02 - free",
-        "🇰🇷 韩国 (South Korea) 03 - free",
-        "🇰🇷 韩国 (South Korea) 04 - free",
-        "🇰🇷 韩国 (South Korea) 05 - free",
-        "🇰🇷 韩国 (South Korea) 06 - free",
-        "🇰🇷 韩国 (South Korea) 07 - free",
-        "🇰🇷 韩国 (South Korea) 08 - free",
-        "🇰🇷 韩国 (South Korea) 09 - free",
-        "🇰🇷 韩国 (South Korea) 10 - free",
-        "🇰🇷 韩国 (South Korea) 11 - free",
-        "🇰🇷 韩国 (South Korea) 12 - free",
-        "🇰🇷 韩国 (South Korea) 13 - free",
-        "🇰🇷 韩国 (South Korea) 14 - free",
-        "🇰🇷 韩国 (South Korea) 15 - free",
-        "🇰🇷 韩国 (South Korea) 16 - free",
-        "🇰🇷 韩国 (South Korea) 17 - free",
-        "🇰🇷 韩国 (South Korea) 18 - free"
+        "🇰🇷 韩国 (South Korea) 01 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 - free",
-        "🇰🇷 韩国 (South Korea) 02 - free",
-        "🇰🇷 韩国 (South Korea) 03 - free",
-        "🇰🇷 韩国 (South Korea) 04 - free",
-        "🇰🇷 韩国 (South Korea) 05 - free",
-        "🇰🇷 韩国 (South Korea) 06 - free",
-        "🇰🇷 韩国 (South Korea) 07 - free",
-        "🇰🇷 韩国 (South Korea) 08 - free",
-        "🇰🇷 韩国 (South Korea) 09 - free",
-        "🇰🇷 韩国 (South Korea) 10 - free",
-        "🇰🇷 韩国 (South Korea) 11 - free",
-        "🇰🇷 韩国 (South Korea) 12 - free",
-        "🇰🇷 韩国 (South Korea) 13 - free",
-        "🇰🇷 韩国 (South Korea) 14 - free",
-        "🇰🇷 韩国 (South Korea) 15 - free",
-        "🇰🇷 韩国 (South Korea) 16 - free",
-        "🇰🇷 韩国 (South Korea) 17 - free",
-        "🇰🇷 韩国 (South Korea) 18 - free"
+        "🇰🇷 韩国 (South Korea) 01 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
