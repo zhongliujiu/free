@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇷 BR 01 - free"
+        "🇧🇷 BR 01 - free",
+        "🇧🇷 BR 02 - free",
+        "🇧🇷 BR 03 - free",
+        "🇧🇷 BR 04 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇷 BR 01 - free"
+        "🇧🇷 BR 01 - free",
+        "🇧🇷 BR 02 - free",
+        "🇧🇷 BR 03 - free",
+        "🇧🇷 BR 04 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
