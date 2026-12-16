@@ -6,16 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 LT 01 - free",
-        "🇱🇹 LT 02 - free"
+        "🇹🇯 TJ 01 - free",
+        "🇹🇯 TJ 02 - free",
+        "🇹🇯 TJ 03 - free",
+        "🇹🇯 TJ 04 - free",
+        "🇹🇯 TJ 05 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 LT 01 - free",
-        "🇱🇹 LT 02 - free"
+        "🇹🇯 TJ 01 - free",
+        "🇹🇯 TJ 02 - free",
+        "🇹🇯 TJ 03 - free",
+        "🇹🇯 TJ 04 - free",
+        "🇹🇯 TJ 05 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },

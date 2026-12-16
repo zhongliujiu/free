@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇵🇭 PH 01 - free",
+        "🇵🇭 PH 02 - free",
+        "🇵🇭 PH 03 - free",
+        "🇵🇭 PH 04 - free",
+        "🇵🇭 PH 05 - free",
+        "🇵🇭 PH 06 - free",
+        "🇵🇭 PH 07 - free",
+        "🇵🇭 PH 08 - free",
+        "🇵🇭 PH 09 - free"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇵🇭 PH 01 - free",
+        "🇵🇭 PH 02 - free",
+        "🇵🇭 PH 03 - free",
+        "🇵🇭 PH 04 - free",
+        "🇵🇭 PH 05 - free",
+        "🇵🇭 PH 06 - free",
+        "🇵🇭 PH 07 - free",
+        "🇵🇭 PH 08 - free",
+        "🇵🇭 PH 09 - free"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

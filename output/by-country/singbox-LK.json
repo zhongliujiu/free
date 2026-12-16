@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇱🇰 LK 01 - free",
+        "🇱🇰 LK 02 - free",
+        "🇱🇰 LK 03 - free",
+        "🇱🇰 LK 04 - free",
+        "🇱🇰 LK 05 - free",
+        "🇱🇰 LK 06 - free",
+        "🇱🇰 LK 07 - free",
+        "🇱🇰 LK 08 - free",
+        "🇱🇰 LK 09 - free"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇱🇰 LK 01 - free",
+        "🇱🇰 LK 02 - free",
+        "🇱🇰 LK 03 - free",
+        "🇱🇰 LK 04 - free",
+        "🇱🇰 LK 05 - free",
+        "🇱🇰 LK 06 - free",
+        "🇱🇰 LK 07 - free",
+        "🇱🇰 LK 08 - free",
+        "🇱🇰 LK 09 - free"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

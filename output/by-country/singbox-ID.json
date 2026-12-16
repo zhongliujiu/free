@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇮🇩 ID 01 - free",
+        "🇮🇩 ID 02 - free",
+        "🇮🇩 ID 03 - free",
+        "🇮🇩 ID 04 - free"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇮🇩 ID 01 - free",
+        "🇮🇩 ID 02 - free",
+        "🇮🇩 ID 03 - free",
+        "🇮🇩 ID 04 - free"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
