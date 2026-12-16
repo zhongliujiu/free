@@ -6,16 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇸 IS 01 - free",
-        "🇮🇸 IS 02 - free"
+        "🇮🇸 IS 01 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇸 IS 01 - free",
-        "🇮🇸 IS 02 - free"
+        "🇮🇸 IS 01 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },

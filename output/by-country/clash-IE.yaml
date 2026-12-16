@@ -12,13 +12,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇪 IE 02 - free
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 03 - free
   type: vmess
   server: 151.245.149.15
   port: 11371
@@ -29,6 +22,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.245.149.15
+- name: 🇮🇪 IE 03 - free
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇪 IE 04 - free
   type: vmess
   server: 151.245.149.15
