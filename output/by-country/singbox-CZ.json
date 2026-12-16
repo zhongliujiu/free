@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 CZ 01 - free"
+        "🇨🇿 CZ 01 - free",
+        "🇨🇿 CZ 02 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 CZ 01 - free"
+        "🇨🇿 CZ 01 - free",
+        "🇨🇿 CZ 02 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
