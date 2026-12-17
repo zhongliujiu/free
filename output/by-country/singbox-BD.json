@@ -6,14 +6,30 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - free"
+        "🇧🇩 BD 01 - free",
+        "🇧🇩 BD 02 - free",
+        "🇧🇩 BD 03 - free",
+        "🇧🇩 BD 04 - free",
+        "🇧🇩 BD 05 - free",
+        "🇧🇩 BD 06 - free",
+        "🇧🇩 BD 07 - free",
+        "🇧🇩 BD 08 - free",
+        "🇧🇩 BD 09 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - free"
+        "🇧🇩 BD 01 - free",
+        "🇧🇩 BD 02 - free",
+        "🇧🇩 BD 03 - free",
+        "🇧🇩 BD 04 - free",
+        "🇧🇩 BD 05 - free",
+        "🇧🇩 BD 06 - free",
+        "🇧🇩 BD 07 - free",
+        "🇧🇩 BD 08 - free",
+        "🇧🇩 BD 09 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
