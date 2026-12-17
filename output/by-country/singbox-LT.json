@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - free"
+        "🇱🇹 LT 01 - free",
+        "🇱🇹 LT 02 - free",
+        "🇱🇹 LT 03 - free",
+        "🇱🇹 LT 04 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - free"
+        "🇱🇹 LT 01 - free",
+        "🇱🇹 LT 02 - free",
+        "🇱🇹 LT 03 - free",
+        "🇱🇹 LT 04 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
