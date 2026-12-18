@@ -6,24 +6,6 @@ log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - free
   type: vmess
-  server: 151.247.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - free
-  type: ss
-  server: 151.247.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - free
-  type: vmess
   server: 151.247.44.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -33,16 +15,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - free
-  type: ss
-  server: hk.juzivpn.icu
-  port: 2096
-  cipher: chacha20-ietf-poly1305
-  password: eb6cd4bc-8636-4326-bb56-00bbc1320de5
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - free
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - free
   type: vmess
-  server: 151.247.44.8
+  server: 151.247.44.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -51,7 +26,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - free
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - free
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - free
   type: vmess
   server: 87.83.171.8
   port: 1270
@@ -62,6 +48,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - free
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ekb.eg
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - free
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇭🇰 中国香港 (Hong Kong) 07 - free
   type: vmess
   server: 151.247.44.6
@@ -74,17 +80,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 08 - free
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - free
   type: vless
   server: 156.226.168.118
   port: 56045
@@ -93,47 +88,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 156.226.168.118
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - free
-  type: ss
-  server: 151.247.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 11 - free
-  type: vmess
-  server: 151.247.44.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 12 - free
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 13 - free
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 14 - free
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - free
   type: vmess
   server: 151.247.44.8
   port: 1270
@@ -144,7 +99,36 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 15 - free
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - free
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - free
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - free
+  type: ss
+  server: 47.242.116.137
+  port: 10612
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - free
   type: vmess
   server: 151.247.44.15
   port: 11371
@@ -155,18 +139,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 16 - free
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - free
   type: vmess
-  server: 151.247.44.6
-  port: 11371
+  server: 87.83.171.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 17 - free
+  servername: 87.83.171.8
+- name: 🇭🇰 中国香港 (Hong Kong) 15 - free
   type: vless
   server: 156.226.168.118
   port: 56045
@@ -175,6 +159,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 156.226.168.118
+- name: 🇭🇰 中国香港 (Hong Kong) 16 - free
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 17 - free
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 18 - free
   type: vmess
   server: 151.247.44.6
@@ -188,30 +194,26 @@ proxies:
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 19 - free
   type: vmess
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 20 - free
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 21 - free
-  type: vmess
   server: 87.83.171.8
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 20 - free
+  type: ss
+  server: 38.207.142.92
+  port: 3443
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 21 - free
+  type: vmess
+  server: 151.247.44.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -232,6 +234,21 @@ proxies:
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 23 - free
   type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 24 - free
+  type: vmess
   server: 87.83.171.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -240,11 +257,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.171.8
-- name: 🇭🇰 中国香港 (Hong Kong) 24 - free
+  servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 25 - free
   type: vmess
-  server: 151.247.44.17
-  port: 1270
+  server: 151.247.44.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -252,15 +269,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 25 - free
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ekb.eg
 - name: 🇭🇰 中国香港 (Hong Kong) 26 - free
   type: vmess
   server: 151.247.44.8
@@ -284,20 +292,18 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 28 - free
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 156.226.168.118
+  port: 56045
+  uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 156.226.168.118
 - name: 🇭🇰 中国香港 (Hong Kong) 29 - free
   type: vmess
-  server: 151.247.44.6
-  port: 11371
+  server: 151.247.44.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -307,63 +313,8 @@ proxies:
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 30 - free
   type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 31 - free
-  type: ss
-  server: 38.207.142.92
-  port: 3443
-  cipher: chacha20-ietf-poly1305
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 32 - free
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 33 - free
-  type: vmess
-  server: 151.247.44.17
+  server: 151.247.44.8
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 34 - free
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 35 - free
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -371,7 +322,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 36 - free
+- name: 🇭🇰 中国香港 (Hong Kong) 31 - free
+  type: vless
+  server: 156.226.168.118
+  port: 56045
+  uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 156.226.168.118
+- name: 🇭🇰 中国香港 (Hong Kong) 32 - free
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 33 - free
   type: vmess
   server: 87.83.171.8
   port: 1270
@@ -382,9 +353,38 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 37 - free
+- name: 🇭🇰 中国香港 (Hong Kong) 34 - free
+  type: ss
+  server: 43.154.98.199
+  port: 18888
+  cipher: chacha20-ietf-poly1305
+  password: 4b6bc6ca5a8dc860
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 35 - free
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 36 - free
   type: vmess
   server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 37 - free
+  type: vmess
+  server: 151.247.44.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -395,7 +395,7 @@ proxies:
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 38 - free
   type: vmess
-  server: 151.247.44.8
+  server: 151.247.44.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -403,7 +403,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇭🇰 中国香港 (Hong Kong) 39 - free
   type: vmess
   server: 151.247.44.8
@@ -425,30 +425,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.171.8
+  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 41 - free
-  type: vmess
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 42 - free
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 43 - free
   type: vmess
   server: 151.247.44.6
   port: 11371
@@ -459,7 +437,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 44 - free
+- name: 🇭🇰 中国香港 (Hong Kong) 42 - free
   type: vmess
   server: 151.247.44.17
   port: 1270
@@ -469,11 +447,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 43 - free
+  type: vless
+  server: 210.0.244.253
+  port: 443
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 44 - free
+  type: vless
+  server: 156.226.168.118
+  port: 56045
+  uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 156.226.168.118
 - name: 🇭🇰 中国香港 (Hong Kong) 45 - free
   type: vmess
-  server: 151.247.44.6
-  port: 11371
+  server: 151.247.44.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -491,8 +490,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 47 - free
+  type: vmess
+  server: 151.247.44.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 48 - free
   type: vmess
   server: 87.83.171.8
   port: 1270
@@ -503,10 +513,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 48 - free
+- name: 🇭🇰 中国香港 (Hong Kong) 49 - free
   type: vmess
-  server: 151.247.44.8
-  port: 1270
+  server: 151.247.44.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -514,18 +524,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 49 - free
-  type: vless
-  server: 210.0.244.253
-  port: 443
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-  servername: cloudflare.com
-  client-fingerprint: random
 - name: 🇭🇰 中国香港 (Hong Kong) 50 - free
   type: vmess
   server: 87.83.171.8
@@ -536,10 +534,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.83.171.8
 - name: 🇭🇰 中国香港 (Hong Kong) 51 - free
+  type: ss
+  server: 151.247.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 52 - free
   type: vmess
-  server: 151.247.44.17
+  server: 151.247.44.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 53 - free
+  type: vmess
+  server: 151.247.44.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -547,26 +563,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 52 - free
-  type: vless
-  server: 156.226.168.118
-  port: 56045
-  uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 156.226.168.118
-- name: 🇭🇰 中国香港 (Hong Kong) 53 - free
-  type: ss
-  server: 47.242.116.137
-  port: 10612
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  udp: true
+  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 54 - free
   type: vmess
-  server: 151.247.44.17
+  server: 151.247.44.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -577,7 +577,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇭🇰 中国香港 (Hong Kong) 55 - free
   type: vmess
-  server: 151.247.44.17
+  server: 87.83.171.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -585,7 +585,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.83.171.8
 - name: 🇭🇰 中国香港 (Hong Kong) 56 - free
   type: vmess
   server: 87.83.171.8
@@ -596,7 +596,91 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 57 - free
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 58 - free
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: 87.83.171.8
+- name: 🇭🇰 中国香港 (Hong Kong) 59 - free
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 60 - free
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 61 - free
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 62 - free
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 63 - free
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 64 - free
+  type: ss
+  server: 151.247.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -658,6 +742,14 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 54 - free
   - 🇭🇰 中国香港 (Hong Kong) 55 - free
   - 🇭🇰 中国香港 (Hong Kong) 56 - free
+  - 🇭🇰 中国香港 (Hong Kong) 57 - free
+  - 🇭🇰 中国香港 (Hong Kong) 58 - free
+  - 🇭🇰 中国香港 (Hong Kong) 59 - free
+  - 🇭🇰 中国香港 (Hong Kong) 60 - free
+  - 🇭🇰 中国香港 (Hong Kong) 61 - free
+  - 🇭🇰 中国香港 (Hong Kong) 62 - free
+  - 🇭🇰 中国香港 (Hong Kong) 63 - free
+  - 🇭🇰 中国香港 (Hong Kong) 64 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -719,5 +811,13 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 54 - free
   - 🇭🇰 中国香港 (Hong Kong) 55 - free
   - 🇭🇰 中国香港 (Hong Kong) 56 - free
+  - 🇭🇰 中国香港 (Hong Kong) 57 - free
+  - 🇭🇰 中国香港 (Hong Kong) 58 - free
+  - 🇭🇰 中国香港 (Hong Kong) 59 - free
+  - 🇭🇰 中国香港 (Hong Kong) 60 - free
+  - 🇭🇰 中国香港 (Hong Kong) 61 - free
+  - 🇭🇰 中国香港 (Hong Kong) 62 - free
+  - 🇭🇰 中国香港 (Hong Kong) 63 - free
+  - 🇭🇰 中国香港 (Hong Kong) 64 - free
 rules:
 - MATCH,PROXIES
