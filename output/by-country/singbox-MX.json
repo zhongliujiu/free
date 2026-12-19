@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇽 MX 01 - free"
+        "🇲🇽 MX 01 - free",
+        "🇲🇽 MX 02 - free",
+        "🇲🇽 MX 03 - free",
+        "🇲🇽 MX 04 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇽 MX 01 - free"
+        "🇲🇽 MX 01 - free",
+        "🇲🇽 MX 02 - free",
+        "🇲🇽 MX 03 - free",
+        "🇲🇽 MX 04 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
