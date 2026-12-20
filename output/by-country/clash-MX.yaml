@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - free
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇲🇽 MX 02 - free
   type: ss
   server: 151.242.20.36
@@ -20,6 +24,17 @@ proxies:
   udp: true
 - name: 🇲🇽 MX 03 - free
   type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 04 - free
+  type: vmess
   server: 151.242.20.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -28,8 +43,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.15
-- name: 🇲🇽 MX 04 - free
+  servername: ''
+- name: 🇲🇽 MX 05 - free
   type: vmess
   server: 151.242.20.35
   port: 1270
@@ -40,14 +55,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 05 - free
+- name: 🇲🇽 MX 06 - free
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 07 - free
   type: ss
   server: 151.242.20.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇽 MX 06 - free
+- name: 🇲🇽 MX 08 - free
   type: vmess
   server: 151.242.20.15
   port: 11371
@@ -58,10 +80,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 07 - free
+- name: 🇲🇽 MX 09 - free
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 10 - free
   type: vmess
-  server: 151.242.20.6
+  server: 151.242.20.15
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.15
+- name: 🇲🇽 MX 11 - free
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -81,6 +121,10 @@ proxy-groups:
   - 🇲🇽 MX 05 - free
   - 🇲🇽 MX 06 - free
   - 🇲🇽 MX 07 - free
+  - 🇲🇽 MX 08 - free
+  - 🇲🇽 MX 09 - free
+  - 🇲🇽 MX 10 - free
+  - 🇲🇽 MX 11 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -93,5 +137,9 @@ proxy-groups:
   - 🇲🇽 MX 05 - free
   - 🇲🇽 MX 06 - free
   - 🇲🇽 MX 07 - free
+  - 🇲🇽 MX 08 - free
+  - 🇲🇽 MX 09 - free
+  - 🇲🇽 MX 10 - free
+  - 🇲🇽 MX 11 - free
 rules:
 - MATCH,PROXIES
