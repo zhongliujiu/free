@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇱 AL 01 - free"
+        "🇦🇱 AL 01 - free",
+        "🇦🇱 AL 02 - free",
+        "🇦🇱 AL 03 - free",
+        "🇦🇱 AL 04 - free",
+        "🇦🇱 AL 05 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇱 AL 01 - free"
+        "🇦🇱 AL 01 - free",
+        "🇦🇱 AL 02 - free",
+        "🇦🇱 AL 03 - free",
+        "🇦🇱 AL 04 - free",
+        "🇦🇱 AL 05 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
