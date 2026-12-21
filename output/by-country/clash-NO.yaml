@@ -16,12 +16,16 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇳🇴 NO 02 - free
-  type: ss
-  server: 82.40.51.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 84.75.165.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇳🇴 NO 03 - free
   type: vmess
   server: 84.75.165.6
@@ -34,9 +38,16 @@ proxies:
   skip-cert-verify: true
   servername: 84.75.165.6
 - name: 🇳🇴 NO 04 - free
+  type: ss
+  server: 82.40.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇴 NO 05 - free
   type: vmess
-  server: 82.40.51.6
-  port: 11371
+  server: 84.75.165.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -44,7 +55,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇴 NO 05 - free
+- name: 🇳🇴 NO 06 - free
   type: vmess
   server: 84.75.165.6
   port: 11371
@@ -55,9 +66,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇳🇴 NO 06 - free
+- name: 🇳🇴 NO 07 - free
   type: vmess
-  server: 84.75.165.24
+  server: 82.40.51.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -65,7 +76,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,6 +88,7 @@ proxy-groups:
   - 🇳🇴 NO 04 - free
   - 🇳🇴 NO 05 - free
   - 🇳🇴 NO 06 - free
+  - 🇳🇴 NO 07 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -88,5 +100,6 @@ proxy-groups:
   - 🇳🇴 NO 04 - free
   - 🇳🇴 NO 05 - free
   - 🇳🇴 NO 06 - free
+  - 🇳🇴 NO 07 - free
 rules:
 - MATCH,PROXIES
