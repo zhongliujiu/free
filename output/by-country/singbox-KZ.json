@@ -6,16 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇺 HU 01 - free",
-        "🇭🇺 HU 02 - free"
+        "🇰🇿 KZ 01 - free",
+        "🇰🇿 KZ 02 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇺 HU 01 - free",
-        "🇭🇺 HU 02 - free"
+        "🇰🇿 KZ 01 - free",
+        "🇰🇿 KZ 02 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
