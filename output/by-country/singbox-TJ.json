@@ -6,28 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇯 TJ 01 - free",
-        "🇹🇯 TJ 02 - free",
-        "🇹🇯 TJ 03 - free",
-        "🇹🇯 TJ 04 - free",
-        "🇹🇯 TJ 05 - free",
-        "🇹🇯 TJ 06 - free",
-        "🇹🇯 TJ 07 - free",
-        "🇹🇯 TJ 08 - free"
+        "🇹🇯 TJ 01 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇯 TJ 01 - free",
-        "🇹🇯 TJ 02 - free",
-        "🇹🇯 TJ 03 - free",
-        "🇹🇯 TJ 04 - free",
-        "🇹🇯 TJ 05 - free",
-        "🇹🇯 TJ 06 - free",
-        "🇹🇯 TJ 07 - free",
-        "🇹🇯 TJ 08 - free"
+        "🇹🇯 TJ 01 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
