@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇿 NZ 01 - free"
+        "🇳🇿 NZ 01 - free",
+        "🇳🇿 NZ 02 - free",
+        "🇳🇿 NZ 03 - free",
+        "🇳🇿 NZ 04 - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇿 NZ 01 - free"
+        "🇳🇿 NZ 01 - free",
+        "🇳🇿 NZ 02 - free",
+        "🇳🇿 NZ 03 - free",
+        "🇳🇿 NZ 04 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
