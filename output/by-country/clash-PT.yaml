@@ -12,13 +12,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇵🇹 PT 02 - free
-  type: ss
-  server: 185.231.233.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇹 PT 03 - free
   type: vmess
   server: 185.222.203.17
   port: 1270
@@ -28,7 +21,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 185.222.203.17
+  servername: None
+- name: 🇵🇹 PT 03 - free
+  type: ss
+  server: 185.231.233.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇵🇹 PT 04 - free
   type: vmess
   server: 185.222.203.6
@@ -50,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 185.222.203.17
 proxy-groups:
 - name: PROXIES
   type: select
