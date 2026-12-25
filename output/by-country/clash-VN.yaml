@@ -5,20 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇻🇳 VN 01 - free
-  type: ss
-  server: 123.31.38.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇻🇳 VN 02 - free
-  type: ss
-  server: 123.31.38.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇻🇳 VN 03 - free
   type: vless
   server: 150.95.109.109
   port: 2086
@@ -26,9 +12,9 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇻🇳 VN 04 - free
+- name: 🇻🇳 VN 02 - free
   type: ss
-  server: 171.244.3.121
+  server: 123.31.38.177
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -40,8 +26,6 @@ proxy-groups:
   - AUTO
   - 🇻🇳 VN 01 - free
   - 🇻🇳 VN 02 - free
-  - 🇻🇳 VN 03 - free
-  - 🇻🇳 VN 04 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,7 +33,5 @@ proxy-groups:
   proxies:
   - 🇻🇳 VN 01 - free
   - 🇻🇳 VN 02 - free
-  - 🇻🇳 VN 03 - free
-  - 🇻🇳 VN 04 - free
 rules:
 - MATCH,PROXIES
