@@ -7,7 +7,9 @@
       "outbounds": [
         "auto",
         "🇵🇱 PL 01 - free",
-        "🇵🇱 PL 02 - free"
+        "🇵🇱 PL 02 - free",
+        "🇵🇱 PL 03 - free",
+        "🇵🇱 PL 04 - free"
       ]
     },
     {
@@ -15,7 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇱 PL 01 - free",
-        "🇵🇱 PL 02 - free"
+        "🇵🇱 PL 02 - free",
+        "🇵🇱 PL 03 - free",
+        "🇵🇱 PL 04 - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
