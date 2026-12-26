@@ -1,0 +1,61 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇰🇿 KZ 01 - free
+  type: vmess
+  server: 38.107.234.57
+  port: 80
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+- name: 🇰🇿 KZ 02 - free
+  type: vmess
+  server: 38.107.234.57
+  port: 80
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: viber.com
+- name: 🇰🇿 KZ 03 - free
+  type: ss
+  server: 52.31.5.193
+  port: 443
+  cipher: MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6RUZ3VWJ5Z1RMZ0NXMFBTVzBobXgvYXQ2SHI5Y3Y2ekQ4OU4zbkUwS2k2ND0
+  password: ''
+  udp: true
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇰🇿 KZ 01 - free
+  - 🇰🇿 KZ 02 - free
+  - 🇰🇿 KZ 03 - free
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇰🇿 KZ 01 - free
+  - 🇰🇿 KZ 02 - free
+  - 🇰🇿 KZ 03 - free
+rules:
+- MATCH,PROXIES
