@@ -18,29 +18,50 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+      Host: ''
 - name: 🇰🇿 KZ 02 - free
   type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  server: 89.44.193.52
+  port: 443
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: ''
   network: ws
   ws-opts:
-    path: /vmess/
+    path: /7788/secret
     headers:
-      Host: viber.com
+      Host: ''
 - name: 🇰🇿 KZ 03 - free
-  type: ss
-  server: 52.31.5.193
+  type: vmess
+  server: 89.44.193.52
   port: 443
-  cipher: MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6RUZ3VWJ5Z1RMZ0NXMFBTVzBobXgvYXQ2SHI5Y3Y2ekQ4OU4zbkUwS2k2ND0
-  password: ''
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /7788/secret
+    headers:
+      Host: ''
+- name: 🇰🇿 KZ 04 - free
+  type: vmess
+  server: 136.176.125.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +70,7 @@ proxy-groups:
   - 🇰🇿 KZ 01 - free
   - 🇰🇿 KZ 02 - free
   - 🇰🇿 KZ 03 - free
+  - 🇰🇿 KZ 04 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -57,5 +79,6 @@ proxy-groups:
   - 🇰🇿 KZ 01 - free
   - 🇰🇿 KZ 02 - free
   - 🇰🇿 KZ 03 - free
+  - 🇰🇿 KZ 04 - free
 rules:
 - MATCH,PROXIES
