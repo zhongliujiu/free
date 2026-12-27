@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇨 SC 01 - free",
-        "🇸🇨 SC 02 - free",
-        "🇸🇨 SC 03 - free"
+        "🇺🇸 美国 (United States) 01 (家宽) - free"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 SC 01 - free",
-        "🇸🇨 SC 02 - free",
-        "🇸🇨 SC 03 - free"
+        "🇺🇸 美国 (United States) 01 (家宽) - free"
       ],
       "url": "https://www.google.com/generate_204"
     },
