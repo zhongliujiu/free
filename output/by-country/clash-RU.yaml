@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - free
   type: vless
-  server: 91.215.42.128
+  server: cdn.dobrotogether.fun
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
@@ -20,7 +20,21 @@ proxies:
       Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 02 - free
   type: vless
-  server: cdn.dobrotogether.fun
+  server: sowt-analitics.me
+  port: 443
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: sowt-analitics.me
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9
+    headers:
+      Host: sowt-analitics.me
+- name: 🇷🇺 俄罗斯 (Russia) 03 - free
+  type: vless
+  server: 91.215.42.128
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
@@ -32,21 +46,25 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 03 - free
+- name: 🇷🇺 俄罗斯 (Russia) 04 - free
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 04 - free
-  type: ss
-  server: 185.184.128.1
-  port: 22
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
-  udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 05 - free
+  type: vmess
+  server: 136.176.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇷🇺 俄罗斯 (Russia) 06 - free
   type: ss
   server: 136.176.124.9
   port: 19999
@@ -63,6 +81,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - free
   - 🇷🇺 俄罗斯 (Russia) 04 - free
   - 🇷🇺 俄罗斯 (Russia) 05 - free
+  - 🇷🇺 俄罗斯 (Russia) 06 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -73,5 +92,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - free
   - 🇷🇺 俄罗斯 (Russia) 04 - free
   - 🇷🇺 俄罗斯 (Russia) 05 - free
+  - 🇷🇺 俄罗斯 (Russia) 06 - free
 rules:
 - MATCH,PROXIES
