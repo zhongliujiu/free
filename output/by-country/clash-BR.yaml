@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - free
   type: ss
-  server: 151.244.213.45
+  server: 151.244.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -20,7 +20,7 @@ proxies:
   udp: true
 - name: 🇧🇷 BR 03 - free
   type: ss
-  server: 151.244.213.9
+  server: 151.244.213.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -34,19 +34,26 @@ proxies:
   udp: true
 - name: 🇧🇷 BR 05 - free
   type: ss
-  server: 151.244.213.36
+  server: 151.244.213.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 06 - free
   type: ss
-  server: 103.14.27.239
+  server: 103.14.27.77
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 07 - free
+  type: ss
+  server: 103.14.27.239
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 08 - free
   type: vmess
   server: 103.88.232.55
   port: 1270
@@ -57,7 +64,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 08 - free
+- name: 🇧🇷 BR 09 - free
+  type: ss
+  server: 103.14.27.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 10 - free
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -81,6 +95,8 @@ proxy-groups:
   - 🇧🇷 BR 06 - free
   - 🇧🇷 BR 07 - free
   - 🇧🇷 BR 08 - free
+  - 🇧🇷 BR 09 - free
+  - 🇧🇷 BR 10 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -94,5 +110,7 @@ proxy-groups:
   - 🇧🇷 BR 06 - free
   - 🇧🇷 BR 07 - free
   - 🇧🇷 BR 08 - free
+  - 🇧🇷 BR 09 - free
+  - 🇧🇷 BR 10 - free
 rules:
 - MATCH,PROXIES
