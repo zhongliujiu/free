@@ -21,10 +21,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 185.222.203.17
 - name: 🇵🇹 PT 03 - free
   type: vmess
-  server: 185.222.203.8
+  server: 185.222.203.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -43,10 +43,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 185.222.203.17
+  servername: None
 - name: 🇵🇹 PT 05 - free
   type: vmess
-  server: 185.222.203.17
+  server: 185.222.203.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -54,7 +54,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
