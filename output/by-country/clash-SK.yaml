@@ -16,13 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇰 SK 02 - free
-  type: ss
-  server: 178.83.150.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇰 SK 03 - free
   type: vmess
   server: 178.83.150.6
   port: 11371
@@ -33,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇰 SK 04 - free
+- name: 🇸🇰 SK 03 - free
   type: vmess
   server: 178.83.150.8
   port: 1270
@@ -52,7 +45,6 @@ proxy-groups:
   - 🇸🇰 SK 01 - free
   - 🇸🇰 SK 02 - free
   - 🇸🇰 SK 03 - free
-  - 🇸🇰 SK 04 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +53,5 @@ proxy-groups:
   - 🇸🇰 SK 01 - free
   - 🇸🇰 SK 02 - free
   - 🇸🇰 SK 03 - free
-  - 🇸🇰 SK 04 - free
 rules:
 - MATCH,PROXIES
