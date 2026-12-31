@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - free
   type: vmess
-  server: 152.233.3.33
+  server: 151.244.14.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -16,24 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇾 MY 02 - free
-  type: ss
-  server: 152.233.3.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 03 - free
-  type: vmess
-  server: 151.244.14.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.14.8
-- name: 🇲🇾 MY 04 - free
   type: vmess
   server: 152.233.3.33
   port: 1270
@@ -44,28 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 05 - free
-  type: ss
-  server: 151.244.14.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 06 - free
-  type: vless
-  server: 192.124.189.90
-  port: 443
-  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 48na9.nsgf.3b8.bc.edui.bbroot.com
-  network: ws
-  ws-opts:
-    path: /pg/li8571-f86256e9bb5299f2
-    headers:
-      Host: 48na9.nsgf.3b8.bc.edui.bbroot.com
-- name: 🇲🇾 MY 07 - free
+- name: 🇲🇾 MY 03 - free
   type: vmess
   server: 151.244.14.17
   port: 1270
@@ -76,6 +37,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇾 MY 04 - free
+  type: vmess
+  server: 151.244.14.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇾 MY 05 - free
+  type: ss
+  server: 152.233.3.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 06 - free
+  type: vmess
+  server: 151.244.14.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 07 - free
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇲🇾 MY 08 - free
   type: ss
   server: 151.244.14.9
@@ -93,29 +90,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇲🇾 MY 10 - free
-  type: vmess
-  server: 151.244.14.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇾 MY 11 - free
-  type: vmess
-  server: 151.244.14.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
+  servername: 151.244.14.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -130,8 +105,6 @@ proxy-groups:
   - 🇲🇾 MY 07 - free
   - 🇲🇾 MY 08 - free
   - 🇲🇾 MY 09 - free
-  - 🇲🇾 MY 10 - free
-  - 🇲🇾 MY 11 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -146,7 +119,5 @@ proxy-groups:
   - 🇲🇾 MY 07 - free
   - 🇲🇾 MY 08 - free
   - 🇲🇾 MY 09 - free
-  - 🇲🇾 MY 10 - free
-  - 🇲🇾 MY 11 - free
 rules:
 - MATCH,PROXIES

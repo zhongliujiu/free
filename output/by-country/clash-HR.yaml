@@ -5,20 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇷 HR 01 - free
-  type: vmess
-  server: 82.47.142.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 79.127.144.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇭🇷 HR 02 - free
   type: vmess
-  server: 82.47.142.6
-  port: 11371
+  server: 82.47.142.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -36,10 +32,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.142.6
+  servername: ''
 - name: 🇭🇷 HR 04 - free
   type: vmess
-  server: 82.47.142.8
+  server: 82.47.142.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -58,8 +54,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇭🇷 HR 06 - free
+  type: vmess
+  server: 82.47.142.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.6
+- name: 🇭🇷 HR 07 - free
+  type: vmess
+  server: 82.47.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.8
+- name: 🇭🇷 HR 08 - free
   type: vmess
   server: 82.47.142.17
   port: 1270
@@ -69,14 +87,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇭🇷 HR 07 - free
-  type: ss
-  server: 79.127.144.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 82.47.142.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -89,6 +100,7 @@ proxy-groups:
   - 🇭🇷 HR 05 - free
   - 🇭🇷 HR 06 - free
   - 🇭🇷 HR 07 - free
+  - 🇭🇷 HR 08 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -101,5 +113,6 @@ proxy-groups:
   - 🇭🇷 HR 05 - free
   - 🇭🇷 HR 06 - free
   - 🇭🇷 HR 07 - free
+  - 🇭🇷 HR 08 - free
 rules:
 - MATCH,PROXIES
