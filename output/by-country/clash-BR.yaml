@@ -6,28 +6,6 @@ log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - free
   type: vmess
-  server: 151.245.115.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇷 BR 02 - free
-  type: vmess
-  server: 151.244.213.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇷 BR 03 - free
-  type: vmess
   server: 151.244.213.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 04 - free
+- name: 🇧🇷 BR 02 - free
   type: vmess
   server: 151.244.213.42
   port: 11371
@@ -48,7 +26,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 05 - free
+- name: 🇧🇷 BR 03 - free
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇷 BR 04 - free
   type: vmess
   server: 151.244.213.53
   port: 1270
@@ -59,9 +48,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 06 - free
+- name: 🇧🇷 BR 05 - free
   type: vmess
-  server: 151.244.213.17
+  server: 151.244.213.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -69,11 +58,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.17
+  servername: None
+- name: 🇧🇷 BR 06 - free
+  type: vmess
+  server: 151.245.115.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇧🇷 BR 07 - free
   type: vmess
-  server: 151.244.213.51
-  port: 11371
+  server: 103.14.27.207
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -99,17 +99,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 10 - free
-  type: vmess
-  server: 103.14.27.207
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -124,7 +113,6 @@ proxy-groups:
   - 🇧🇷 BR 07 - free
   - 🇧🇷 BR 08 - free
   - 🇧🇷 BR 09 - free
-  - 🇧🇷 BR 10 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -139,6 +127,5 @@ proxy-groups:
   - 🇧🇷 BR 07 - free
   - 🇧🇷 BR 08 - free
   - 🇧🇷 BR 09 - free
-  - 🇧🇷 BR 10 - free
 rules:
 - MATCH,PROXIES
