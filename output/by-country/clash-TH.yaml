@@ -17,15 +17,15 @@ proxies:
   servername: None
 - name: 🇹🇭 TH 02 - free
   type: vmess
-  server: 82.110.49.15
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 03 - free
   type: vmess
   server: 82.110.49.17
@@ -38,6 +38,17 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇹🇭 TH 04 - free
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 05 - free
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -50,7 +61,7 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 05 - free
+- name: 🇹🇭 TH 06 - free
   type: vmess
   server: 82.110.49.15
   port: 11371
@@ -61,32 +72,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 06 - free
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 07 - free
-  type: vmess
-  server: 8.213.195.38
-  port: 31674
-  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /111
-    headers:
-      Host: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -98,7 +83,6 @@ proxy-groups:
   - 🇹🇭 TH 04 - free
   - 🇹🇭 TH 05 - free
   - 🇹🇭 TH 06 - free
-  - 🇹🇭 TH 07 - free
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -110,6 +94,5 @@ proxy-groups:
   - 🇹🇭 TH 04 - free
   - 🇹🇭 TH 05 - free
   - 🇹🇭 TH 06 - free
-  - 🇹🇭 TH 07 - free
 rules:
 - MATCH,PROXIES
